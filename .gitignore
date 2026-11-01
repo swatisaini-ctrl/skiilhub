@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment Variables & Secrets (NEVER push .env to git)
+.env
+*.env
+!.env.example
+*/*.env
+!*/.env.example
+
+# Production builds
+dist/
+build/
+*/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploaded Files in Dev (keep directory structure)
+backend/uploads/notes/*
+!backend/uploads/notes/.gitkeep
+backend/uploads/submissions/*
+!backend/uploads/submissions/.gitkeep
+
+# System Files
+.DS_Store
+Thumbs.db
